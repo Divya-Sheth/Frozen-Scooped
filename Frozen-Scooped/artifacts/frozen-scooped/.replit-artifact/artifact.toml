@@ -1,0 +1,31 @@
+kind = "web"
+previewPath = "/"
+title = "Frozen Scooped"
+version = "1.0.0"
+id = "artifacts/frozen-scooped"
+router = "path"
+
+[[integratedSkills]]
+name = "react-vite"
+version = "1.0.0"
+
+[[services]]
+name = "web"
+paths = [ "/" ]
+localPort = 18965
+
+[services.development]
+run = "pnpm --filter @workspace/frozen-scooped run dev"
+
+[services.production]
+build = [ "pnpm", "--filter", "@workspace/frozen-scooped", "run", "build" ]
+publicDir = "artifacts/frozen-scooped/dist/public"
+serve = "static"
+
+[[services.production.rewrites]]
+from = "/*"
+to = "/index.html"
+
+[services.env]
+PORT = "18965"
+BASE_PATH = "/"

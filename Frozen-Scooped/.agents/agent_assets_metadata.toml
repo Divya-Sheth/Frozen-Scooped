@@ -1,0 +1,254 @@
+uploads = []
+
+[[generated]]
+id = "FzjkoXaVvJVCYEsJObfGK"
+uri = "file://artifacts/frozen-scooped/public/hero.png"
+type = "image"
+title = "Hero ice cream scene"
+
+[[generated]]
+id = "e1ccA-kMGHmaXhOFELgPC"
+uri = "file://artifacts/frozen-scooped/public/product-1.png"
+type = "image"
+title = "Strawberry Dream Cone"
+
+[[generated]]
+id = "9D2126_mxcF5kMOXbj_75"
+uri = "file://artifacts/frozen-scooped/public/product-2.png"
+type = "image"
+title = "Belgian Chocolate Cup"
+
+[[generated]]
+id = "Vrwk-P8OADaLdFnqDPfJC"
+uri = "file://artifacts/frozen-scooped/public/product-3.png"
+type = "image"
+title = "Mango Sorbet Stick"
+
+[[generated]]
+id = "dEZD7ptB5sFJSsg1DgpFp"
+uri = "file://artifacts/frozen-scooped/public/product-4.png"
+type = "image"
+title = "Pistachio Rose Cup"
+
+[[generated]]
+id = "mIMxH7UMOr5-U6S-13azI"
+uri = "file://artifacts/frozen-scooped/public/product-5.png"
+type = "image"
+title = "Cookies Cream Cone"
+
+[[generated]]
+id = "3rKDSLpqvq_11_c3TEXzW"
+uri = "file://artifacts/frozen-scooped/public/product-6.png"
+type = "image"
+title = "Vanilla Bean Royale"
+
+[[generated]]
+id = "ksskgNvnO13XahxetVSiQ"
+uri = "file://artifacts/frozen-scooped/public/product-7.png"
+type = "image"
+title = "Blueberry Cheesecake Scoop"
+
+[[generated]]
+id = "XUXT_i_XR7_GfJSK18ag9"
+uri = "file://artifacts/frozen-scooped/public/product-8.png"
+type = "image"
+title = "Salted Caramel Swirl"
+
+[[generated]]
+id = "OioxP1exKKk8wRM6VfEKr"
+uri = "file://artifacts/frozen-scooped/public/about.png"
+type = "image"
+title = "About store making"
+
+[[generated]]
+id = "N-Qa-hVrg_fXL7RxLrPJz"
+uri = "file://attached_assets/generated_images/premium_mint_chocolate_chip_b262.png"
+type = "image"
+title = "generated_image"
+
+[[generated]]
+id = "FYAwC3U91ksIr3gTKAV9p"
+uri = "file://attached_assets/generated_images/premium_red_velvet_ice_ec1d.png"
+type = "image"
+title = "generated_image"
+
+[[generated]]
+id = "NNK5pML_LD2zrBhCh-xcg"
+uri = "file://attached_assets/generated_images/premium_raspberry_ripple_ice_1b42.png"
+type = "image"
+title = "generated_image"
+
+[[generated]]
+id = "tL9URllNajrDBjhZzZjZC"
+uri = "file://attached_assets/generated_images/premium_lychee_and_rose_fa62.png"
+type = "image"
+title = "generated_image"
+
+[[generated]]
+id = "D3ewgnD7cnVZ2FJZRvGU5"
+uri = "file://attached_assets/generated_images/premium_passion_fruit_sorbet_5491.png"
+type = "image"
+title = "generated_image"
+
+[[generated]]
+id = "v4vDosFaqZgFinYhdbSL1"
+uri = "file://attached_assets/generated_images/premium_watermelon_freeze_ice_b718.png"
+type = "image"
+title = "generated_image"
+
+[[generated]]
+id = "v5zu2Ej1Sa3VtI6kBTO9f"
+uri = "file://attached_assets/generated_images/premium_dark_chocolate_truffle_c289.png"
+type = "image"
+title = "generated_image"
+
+[[generated]]
+id = "Y5lbCUvJNFa2x0_PU8nCZ"
+uri = "file://artifacts/frozen-scooped/public/product-9.png"
+type = "image"
+title = "mint choc chip ice cream"
+
+[[generated]]
+id = "NTzZNpX5XPAh-_eWOtAM9"
+uri = "file://artifacts/frozen-scooped/public/product-10.png"
+type = "image"
+title = "red velvet ice cream"
+
+[[generated]]
+id = "yxzsfRmVccosuCprWdMuz"
+uri = "file://artifacts/frozen-scooped/public/product-11.png"
+type = "image"
+title = "raspberry ripple ice cream"
+
+[[generated]]
+id = "6-R34GfX8f3Ig-k2zW5BU"
+uri = "file://artifacts/frozen-scooped/public/product-12.png"
+type = "image"
+title = "lychee rose popsicle"
+
+[[generated]]
+id = "eUVD2zpht3zObdabzGE1E"
+uri = "file://artifacts/frozen-scooped/public/product-13.png"
+type = "image"
+title = "passion fruit sorbet"
+
+[[generated]]
+id = "gEi7j9bE9JNI1dB1BPEx_"
+uri = "file://artifacts/frozen-scooped/public/product-14.png"
+type = "image"
+title = "watermelon popsicle"
+
+[[generated]]
+id = "CHT9852B3rCMZ86FN2BCf"
+uri = "file://artifacts/frozen-scooped/public/chatbot-icon.png"
+type = "image"
+title = "chatbot smiley icon"
+
+[[generated]]
+id = "5cmRQysXK6thfIVgPICJ9"
+uri = "file://artifacts/frozen-scooped/public/family-pack-1.png"
+type = "image"
+title = "family pack box ice cream"
+
+[[generated]]
+id = "OHmRFQ7Hg2nI1EfedcxRx"
+uri = "file://artifacts/frozen-scooped/public/family-pack-2.png"
+type = "image"
+title = "assorted family pack box"
+
+[[generated]]
+id = "beKeIPaWjYn_kljKMCgi0"
+uri = "file://artifacts/frozen-scooped/public/topping-choco-chips.png"
+type = "image"
+title = "choco chips topping"
+
+[[generated]]
+id = "hSyECjcFTxv-2AAnm2wnl"
+uri = "file://artifacts/frozen-scooped/public/topping-gems.png"
+type = "image"
+title = "candy gems topping"
+
+[[generated]]
+id = "iqPsjNzDNQK_ss-rpImAS"
+uri = "file://artifacts/frozen-scooped/public/topping-sprinkles.png"
+type = "image"
+title = "rainbow sprinkles topping"
+
+[[generated]]
+id = "Tc5BBDSqveSWFnBObosHa"
+uri = "file://artifacts/frozen-scooped/public/topping-nuts.png"
+type = "image"
+title = "mixed nuts topping"
+
+[[generated]]
+id = "ng0WdFfWW0bvxJalpInKb"
+uri = "file://artifacts/frozen-scooped/public/topping-caramel.png"
+type = "image"
+title = "caramel drizzle topping"
+
+[[generated]]
+id = "bqUL8VWzsI7bkFn82Np7v"
+uri = "file://artifacts/frozen-scooped/public/bag-pink.png"
+type = "image"
+title = "pink gift bag"
+
+[[generated]]
+id = "VcpDxUUU6vSAtZRsADGcK"
+uri = "file://artifacts/frozen-scooped/public/bag-blue.png"
+type = "image"
+title = "blue gift bag"
+
+[[generated]]
+id = "YDhHxh-RoNum-3EV4LKzM"
+uri = "file://artifacts/frozen-scooped/public/bag-orange.png"
+type = "image"
+title = "orange gift bag"
+
+[[generated]]
+id = "PNjFKnZvE9goia5hvAmh0"
+uri = "file://artifacts/frozen-scooped/public/bag-white.png"
+type = "image"
+title = "white gift bag"
+
+[[generated]]
+id = "C7OFyW01I_YKmyTtHmU5Z"
+uri = "file://artifacts/frozen-scooped/public/bag-purple.png"
+type = "image"
+title = "purple gift bag"
+
+[[generated]]
+id = "qd9Hcqge2-wwh9-fZhSfh"
+uri = "file://artifacts/frozen-scooped/public/sticker-cone.png"
+type = "image"
+title = "cute cone sticker"
+
+[[generated]]
+id = "Viv3QLKmkOQzfKlC_96o8"
+uri = "file://artifacts/frozen-scooped/public/sticker-strawberry.png"
+type = "image"
+title = "cute strawberry sticker"
+
+[[generated]]
+id = "t46IpwHmDondEQgXz79Kv"
+uri = "file://artifacts/frozen-scooped/public/sticker-cookie.png"
+type = "image"
+title = "cute cookie sticker"
+
+[[generated]]
+id = "6Q1iCz2lYkbQddEHN4SXc"
+uri = "file://artifacts/frozen-scooped/public/sticker-heart.png"
+type = "image"
+title = "cute heart sticker"
+
+[[generated]]
+id = "ilIbECvXghob29UJUPGSR"
+uri = "file://artifacts/frozen-scooped/public/sticker-sundae.png"
+type = "image"
+title = "cute sundae sticker"
+
+[[outputs]]
+id = "6sYUi52TC5St8_-ex1q5H"
+uri = "file://frozen-scooped-project.zip"
+type = "unspecified"
+title = "Frozen Scooped website ZIP"
+description = "Downloadable ZIP of the latest Frozen Scooped website source, assets, and configuration."

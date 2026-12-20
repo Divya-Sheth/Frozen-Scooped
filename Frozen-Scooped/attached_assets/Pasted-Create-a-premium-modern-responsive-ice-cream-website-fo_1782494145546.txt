@@ -1,0 +1,326 @@
+Create a premium, modern, responsive ice cream website for my brand "Frozen Scooped."
+
+Theme:
+The website should feel luxurious, playful, fresh, and colorful while maintaining a premium appearance. Use smooth animations, rounded cards, glassmorphism where appropriate, beautiful gradients, and high-quality ice cream imagery.
+
+Primary Colors:
+- Sky Blue
+- Soft Pink
+- White
+
+Accent Colors:
+- Chocolate Brown
+- Mango Yellow
+- Mint Green
+
+Fonts:
+Use modern fonts like Poppins or Nunito.
+
+The website should be mobile-first, responsive, and fast.
+
+-------------------------------------
+Pages
+-------------------------------------
+
+1. Home
+- Full-screen hero banner
+- Large premium ice cream image
+- Brand logo
+- Tagline:
+  "Every Scoop Brings Happiness"
+
+Buttons:
+- Explore Menu
+- Order Now
+- Contact Us
+
+Display:
+- Best Sellers
+- New Arrivals
+- Summer Specials
+- Customer Favorites
+- Featured Collections
+
+-------------------------------------
+
+2. Menu
+
+Create attractive product cards with:
+
+- Product Image
+- Product Name
+- Price
+- Flavor
+- Size
+- Short Description
+- Add to Cart Button
+
+-------------------------------------
+
+3. Categories
+
+Create category cards for:
+
+Cup Ice Cream
+
+Cone Ice Cream
+
+Stick Ice Cream
+
+Ice Cream Cakes
+
+Chocolate Collection
+
+Fruit Collection
+
+Premium Collection
+
+Kids Collection
+
+Family Packs
+
+Sugar-Free Collection
+
+Seasonal Specials
+
+Limited Edition
+
+-------------------------------------
+
+4. Budget Section
+
+Products Under ₹20
+
+Products Under ₹50
+
+Products Under ₹100
+
+Premium Collection
+
+Family Packs
+
+-------------------------------------
+
+5. Search & Filter
+
+Search products by
+
+- Name
+- Flavor
+- Category
+
+Filter by
+
+- Price
+- Flavor
+- Popularity
+- Newest
+- Best Seller
+
+-------------------------------------
+
+6. Offers
+
+Display promotional cards:
+
+Buy 2 Get 1
+
+Weekend Offers
+
+Birthday Offers
+
+Family Combos
+
+Kids Combo
+
+Festival Discounts
+
+-------------------------------------
+
+7. Gallery
+
+Beautiful photo gallery
+
+Videos
+
+Store Interior
+
+Ice Cream Display
+
+Happy Customers
+
+-------------------------------------
+
+8. About Us
+
+Include a premium company story.
+
+Example:
+
+Frozen Scooped serves handcrafted premium ice creams made with high-quality ingredients, fresh flavors, and unforgettable taste experiences.
+
+-------------------------------------
+
+9. Customer Reviews
+
+Display ratings
+
+★★★★★
+
+Customer testimonials
+
+-------------------------------------
+
+10. Contact
+
+Include
+
+Google Map
+
+Address
+
+Phone Number
+
+WhatsApp
+
+Email
+
+Opening Hours
+
+Instagram
+
+Facebook
+
+-------------------------------------
+
+11. Shopping Cart
+
+Allow users to
+
+Add products
+
+Increase quantity
+
+Remove items
+
+View subtotal
+
+Proceed to Checkout
+
+-------------------------------------
+
+12. Checkout
+
+Fields:
+
+Name
+
+Phone Number
+
+Delivery Address
+
+Payment Method
+
+UPI
+
+Card
+
+Cash on Delivery
+
+-------------------------------------
+
+13. FAQ
+
+Store timing
+
+Delivery areas
+
+Birthday cake orders
+
+Sugar-free availability
+
+Return policy
+
+-------------------------------------
+
+14. Footer
+
+Logo
+
+Quick Links
+
+Categories
+
+Social Media
+
+Copyright
+
+Privacy Policy
+
+Terms & Conditions
+
+-------------------------------------
+
+Extra Features
+
+Best Seller Badge
+
+Trending Badge
+
+New Arrival Badge
+
+Discount Labels
+
+Smooth Hover Animations
+
+Loading Animation
+
+Scroll Animations
+
+Sticky Navigation
+
+Floating WhatsApp Button
+
+Back to Top Button
+
+Newsletter Subscription
+
+Dark Footer
+
+Beautiful Product Cards
+
+Premium Responsive Design
+
+SEO Friendly
+
+Fast Loading
+
+Accessible Design
+
+-------------------------------------
+
+Navigation Menu
+
+Home
+
+Menu
+
+Categories
+
+Offers
+
+Best Sellers
+
+Gallery
+
+About
+
+Contact
+
+Cart
+
+-------------------------------------
+
+Overall Design Goal
+
+Create a website that looks as premium as brands like Baskin-Robbins, Haagen-Dazs, and Magnum while maintaining a unique identity for Frozen Scooped. The website should immediately make visitors crave ice cream through vibrant visuals, elegant typography, smooth animations, and an intuitive shopping experience.
